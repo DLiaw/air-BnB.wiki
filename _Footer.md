@@ -3,6 +3,8 @@
 
 - 🔭 I’m currently working on cloning [airBnB-22](https://mybnb-22.herokuapp.com/)
 
+-[README.md](https://github.com/DLiaw/air-BnB#readme)
+
 - 📫 How to reach me **DL0429922@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
